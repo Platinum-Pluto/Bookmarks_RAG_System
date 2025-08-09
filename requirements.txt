@@ -1,0 +1,6 @@
+langchain_huggingface
+langchain_qdrant
+qdrant_client
+langchain_core
+fastapi
+sentence-transformers

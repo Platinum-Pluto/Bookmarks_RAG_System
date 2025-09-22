@@ -2,5 +2,9 @@ langchain_huggingface
 langchain_qdrant
 qdrant_client
 langchain_core
-fastapi
 sentence-transformers
+pytubefix
+fastapi
+uvicorn[standard]
+pydantic
+fastembed
